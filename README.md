@@ -1,7 +1,7 @@
 # Compilador de Fortran
 
 Proyecto final de Compiladores (D04, 2026-B), CUCEI, Universidad de Guadalajara.
-Bradley Maximillian Johnson Beltran (223378957).
+Bradley Maximillian Johnson Beltran.
 
 Compilador para un subconjunto de Fortran 90 escrito en Python, con un IDE propio. El programa
 fuente pasa por análisis léxico, sintáctico y semántico, se traduce a código intermedio para una
